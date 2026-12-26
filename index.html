@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shivam Kumar, AI and full-stack developer</title>
+<meta name="description" content="B.Tech IT student at MITS Gwalior who builds AI and web apps and tests whether they work. Open to internships across IT.">
+<meta property="og:title" content="Shivam Kumar, AI and full-stack developer">
+<meta property="og:description" content="Pick the role you are hiring for and see the proof.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B0405">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='9' fill='%23B3202A'/%3E%3Ctext x='20' y='27' font-family='Arial' font-weight='700' font-size='18' text-anchor='middle' fill='%23fff'%3ESK%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:Instrument;src:url(instrument-sans.woff2) format("woff2");font-weight:400 700;font-stretch:75% 100%;font-display:swap}
+:root{--bg:#0B0405;--panel:#170A0C;--line:#3B1D20;--blood:#5A0808;--red:#B3202A;--hot:#F0525A;--text:#F7EFEE;--soft:#C2AFAE;--pad:clamp(20px,5vw,76px);
+--mesh:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='84' height='84'%3E%3Crect x='1.5' y='1.5' width='81' height='81' rx='9' fill='none' stroke='%23ffb3ac' stroke-width='1.2'/%3E%3C/svg%3E")}
+*{box-sizing:border-box;margin:0}[hidden]{display:none!important}
+html{scroll-behavior:smooth;scroll-padding-top:24px;color-scheme:dark}
+body{font:400 1.0625rem/1.55 Instrument,system-ui,sans-serif;color:var(--text);background:var(--bg);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-underline-offset:.25em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}
+:focus-visible{outline:3px solid #fff;outline-offset:3px}
+h1,h2,h3{font-weight:600;line-height:1.04;letter-spacing:-.035em;text-wrap:balance}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1360px;margin:auto;padding-inline:var(--pad)}
+/* hero */
+.hero{position:relative;overflow:hidden;isolation:isolate;background:radial-gradient(62% 85% at 76% 42%,#C22B33 0,#7d1218 34%,#3a0709 62%,var(--bg) 92%);--x:76%;--y:38%}
+.hero:before,.hero:after{content:"";position:absolute;inset:0;background:var(--mesh);z-index:-1;pointer-events:none}
+.hero:before{opacity:.3;-webkit-mask:linear-gradient(100deg,transparent 30%,#000 62%);mask:linear-gradient(100deg,transparent 30%,#000 62%)}
+.hero:after{opacity:.85;-webkit-mask:radial-gradient(230px at var(--x) var(--y),#000,transparent);mask:radial-gradient(230px at var(--x) var(--y),#000,transparent)}
+nav{display:flex;flex-wrap:wrap;gap:0 30px;align-items:center;padding-block:20px}
+nav a{text-decoration:none;padding:10px 0}nav a:hover{text-decoration:underline}
+nav .me{font-weight:650;margin-right:auto;font-size:1.15rem;letter-spacing:-.02em}
+.stage{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);min-height:min(760px,calc(100vh - 86px))}
+.say{align-self:center;padding-block:40px 110px}
+h1{font-size:clamp(2.7rem,5.5vw,5.2rem);line-height:.98}
+.lede{font-size:clamp(1.1rem,1.45vw,1.3rem);max-width:44ch;margin:26px 0 34px;color:#f0dcda}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;border-radius:8px;border:1px solid #ffffff80;text-decoration:none;font-weight:600}
+.btn:hover{background:#ffffff1c}.btn.p{background:#fff;color:#2a0507;border-color:#fff}.btn.p:hover{background:#ffd9d5}
+.me-pic{position:relative;align-self:end;height:100%;min-height:440px}
+.me-pic img{position:absolute;bottom:0;left:50%;transform:translateX(-50%);height:min(100%,700px);width:auto;max-width:none;filter:drop-shadow(0 0 30px #ff5a5070);-webkit-mask:linear-gradient(#000 62%,transparent 97%),linear-gradient(90deg,transparent 0,#000 17%,#000 83%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 62%,transparent 97%),linear-gradient(90deg,transparent 0,#000 17%,#000 83%,transparent);mask-composite:intersect}
+.fade{position:absolute;inset:auto 0 0;height:170px;background:linear-gradient(transparent,var(--bg));pointer-events:none;z-index:-1}
+.stack{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 34px;list-style:none;padding:26px 0 0;color:var(--soft);font-size:1.2rem;font-weight:550;letter-spacing:-.02em}
+section{padding-top:clamp(76px,10vw,144px)}
+h2{font-size:clamp(2.1rem,4vw,3.5rem);margin-bottom:clamp(26px,3.6vw,48px);max-width:18ch}
+h3{font-size:clamp(1.45rem,2vw,1.85rem)}
+/* role finder */
+.roles{display:flex;flex-wrap:wrap;gap:8px}
+.roles button{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:0 16px;min-height:46px;cursor:pointer}
+.roles button:hover{border-color:var(--hot)}
+.roles button[aria-pressed=true]{background:#fff;border-color:#fff;color:#2a0507;font-weight:600}
+.tiles{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:6px;margin-top:24px}
+.tile{min-height:92px;border:1px solid var(--line);border-radius:10px;background:var(--panel);color:var(--soft);cursor:pointer;padding:10px;font-size:.98rem;line-height:1.2;text-align:left;display:flex;align-items:flex-end;transition:background-color .25s,color .25s,border-color .25s,box-shadow .25s;transition-delay:var(--d,0ms)}
+.tile:hover{border-color:var(--hot)}
+.tile.on{background:linear-gradient(160deg,#cf2f38,#7a1118);border-color:#f58a85;color:#fff;font-weight:600;box-shadow:0 0 26px #d2333a55}
+.tile.pick{outline:2px solid #fff;outline-offset:1px}
+.ans{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:24px clamp(24px,5vw,80px);margin-top:30px}
+form{display:flex;border-bottom:1px solid #8a5b5c;align-self:start}
+input{flex:1;min-width:0;background:none;border:0;padding:12px 0;font-size:1.1rem}input::placeholder{color:var(--soft);opacity:1}
+form button{background:none;border:0;cursor:pointer;font-weight:600;padding:0 0 0 16px;min-height:46px}
+.proof{min-height:12.5rem}.proof .sum{font-weight:600;font-size:1.2rem;margin-bottom:8px}
+.proof ul{list-style:none;padding:0}.proof li{padding:11px 0;border-top:1px solid var(--line)}
+/* projects */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:64px clamp(20px,3vw,44px);padding-bottom:110px}
+.grid article:nth-child(even){transform:translateY(110px)}
+.shot{display:block;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--mesh) center/56px,radial-gradient(90% 110% at 70% 10%,#a81f28,#3a0709);padding:clamp(20px,3.4vw,48px) clamp(20px,3.4vw,48px) 0;aspect-ratio:16/10.4}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:left top;border-radius:8px 8px 0 0;box-shadow:0 12px 50px #0009}
+.shot.wide{display:flex;align-items:center;padding-block:clamp(20px,3.4vw,48px)}.shot.wide img{height:auto;border-radius:8px}
+.shot:hover img{outline:2px solid #ffd3cf}
+article h3{margin:22px 0 10px}article p{max-width:56ch}article p+p{margin-top:8px}.soft{color:var(--soft)}
+.links{display:flex;flex-wrap:wrap;gap:0 24px;margin-top:10px;font-weight:600}.links a{padding:8px 0}
+.diff{height:100%;background:#120708;border-radius:8px 8px 0 0;padding:clamp(14px,2vw,28px);display:grid;align-content:start;gap:10px;box-shadow:0 12px 50px #0009;font-size:clamp(.85rem,1.15vw,1.05rem)}
+.diff div{padding:7px 12px;border-radius:5px;background:#ffffff0d}.diff .del{background:#7a111866;text-decoration:line-through;color:#ffb9b4}.diff .add{background:#1f6b4a80;color:#c5f5dc}.diff b{font-weight:600}
+.ml{max-width:68ch;margin-top:20px}
+/* test + film */
+.test{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:28px clamp(24px,5vw,80px);align-items:end}
+.test h2{margin-bottom:18px}
+.row+.row{margin-top:24px}.row div{display:grid;grid-template-columns:repeat(16,1fr);gap:4px;margin-top:8px}
+.row i{aspect-ratio:1;border-radius:4px;border:1px solid var(--line);background:var(--panel)}.row i.y{background:var(--red);border-color:#f58a85}.row.w i.y{background:#8c7a79;border-color:#c2afae}
+.film{display:block;position:relative;margin-top:clamp(40px,5vw,72px);border-radius:16px;overflow:hidden;border:1px solid var(--line);text-decoration:none}
+.film img{display:block;width:100%;aspect-ratio:16/8;object-fit:cover;object-position:center top;filter:grayscale(1) invert(1) contrast(1.15)}
+.film span{position:absolute;z-index:1;right:20px;left:clamp(20px,4vw,56px);bottom:clamp(20px,4vw,48px);display:flex;align-items:center;gap:20px;font-size:clamp(1.15rem,2.6vw,2.1rem);font-weight:600;letter-spacing:-.03em;line-height:1.1}
+.film svg{width:clamp(56px,6vw,84px);flex:none}.film:after{content:"";position:absolute;inset:0;background:linear-gradient(15deg,#7a1118 4%,#5a0808d9 34%,#a81f2866);transition:opacity .2s}.film:hover:after{opacity:.82}
+.glow{position:absolute;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}
+.for{margin:-14px 0 28px;font-weight:600;font-size:1.15rem;max-width:40ch}
+.copy{margin-top:14px;background:none;border:1px solid #8a5b5c;border-radius:8px;min-height:46px;padding:0 18px;cursor:pointer;font-weight:600}.copy:hover{border-color:#fff}
+/* tamper demo */
+.seal{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:32px clamp(24px,5vw,80px);border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:clamp(22px,4vw,56px)}
+.seal h2{margin-bottom:16px}
+.seal label{display:block;margin-top:16px;font-weight:600}
+.seal input{width:100%;margin-top:6px;border:1px solid #8a5b5c;border-radius:8px;padding:0 14px;min-height:48px;background:var(--bg)}
+.prints{display:grid;grid-template-columns:1fr 1fr;gap:clamp(14px,2.4vw,32px)}
+.print{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;margin-top:10px}
+.print i{aspect-ratio:1;border-radius:5px;background:rgb(255 214 206/var(--v));border:1px solid #ffffff1f;transition:background-color .2s}
+.print i.bad{background:color-mix(in srgb,#f0525a calc(var(--v)*100%),#6b0d14);border-color:#ff9c95}
+.verdict{margin-top:22px;font-size:clamp(1.2rem,1.9vw,1.6rem);font-weight:600;line-height:1.2;letter-spacing:-.02em;min-height:2.4em}
+.verdict.bad{color:#ff8f88}
+/* facts */
+dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px clamp(20px,3vw,48px);padding:18px 0;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0;max-width:72ch}dd span{color:var(--soft)}
+footer{margin-top:clamp(80px,10vw,150px);padding-block:clamp(64px,9vw,130px) 48px;background:var(--mesh),radial-gradient(80% 130% at 85% 100%,#a81f28,#4a090c 50%,var(--bg));background-blend-mode:soft-light}
+footer h2{font-size:clamp(2.4rem,5.6vw,5rem);margin-bottom:20px}footer .btns{margin-top:32px}
+.btn.mail{overflow-wrap:anywhere}
+@media(max-width:900px){
+nav{gap:0 clamp(12px,4vw,22px)}nav .me{width:100%}
+.stage,.ans,.test,.grid,.seal{grid-template-columns:minmax(0,1fr)}
+.stage{min-height:0}.say{padding-block:28px 12px}
+.me-pic{min-height:0;height:min(112vw,620px)}
+.hero{background:radial-gradient(110% 52% at 55% 72%,#C22B33 0,#7d1218 40%,#3a0709 70%,var(--bg) 100%);--x:55%;--y:70%}
+.hero:before{-webkit-mask:linear-gradient(transparent 30%,#000 65%);mask:linear-gradient(transparent 30%,#000 65%)}
+.stack{justify-content:flex-start;font-size:1.05rem;gap:6px 22px}
+.tiles{grid-template-columns:repeat(4,minmax(0,1fr))}
+.grid{padding-bottom:0;gap:52px}.grid article:nth-child(even){transform:none}
+.proof{min-height:0}.film img{aspect-ratio:4/3;object-position:left top}
+}
+@media(max-width:600px){.tile{padding:8px}dl div{grid-template-columns:1fr}.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.tile{min-height:70px;font-size:.92rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tile{transition:none}}
+</style>
+</head>
+<body>
+<header class="hero"><canvas class="glow" aria-hidden="true"></canvas><div class="wrap">
+<nav aria-label="Main"><span class="me">Shivam Kumar</span><a href="#work">Work</a><a href="#skills">Skills</a><a href="#background">Background</a><a href="#contact">Contact</a></nav>
+<div class="stage">
+<div class="say"><h1>I build AI and web apps, then prove they work</h1>
+<p class="lede">I'm Shivam, a B.Tech IT student at MITS Gwalior. I'm open to internships across IT, can work remotely and can join immediately.</p>
+<p class="for" hidden></p>
+<div class="btns"><a class="btn p" href="#roles">See if I fit your role</a><a class="btn" href="Shivam_Kumar_Resume.pdf" download>Download resume</a></div></div>
+<div class="me-pic"><img src="shivam.webp" width="1122" height="1422" alt="Portrait of Shivam Kumar in a dark blazer"></div>
+</div></div><div class="fade"></div></header>
+
+<main class="wrap">
+<ul class="stack" aria-label="Main tools"><li>Python</li><li>React</li><li>TypeScript</li><li>Node.js</li><li>Gemini</li><li>Chroma</li><li>Django</li><li>Docker</li></ul>
+
+<section id="roles"><h2 id="ask">What role are you hiring for?</h2>
+<div class="roles" role="group" aria-labelledby="ask"></div>
+<div class="tiles" role="group" aria-label="Facts about my work"></div>
+<div class="ans"><div><form role="search"><input id="q" type="search" autocomplete="off" aria-label="Search for a skill" placeholder="Or type a skill, like Docker"><button>Find proof</button></form><button class="copy" type="button">Copy a link for this role</button></div>
+<div class="proof" aria-live="polite"></div></div></section>
+
+<section id="work"><h2>Projects you can open and check</h2>
+<div class="grid">
+<article id="nyay"><a class="shot wide" href="https://nyay-setu-ai.onrender.com/landing.html"><img src="nyay-setu.jpg" width="1300" height="684" alt="Nyay Setu AI cover showing a farmer in a green field"></a>
+<h3>Nyay Setu AI</h3><p>Farmers file crop-loss claims and officers check them against photos and weather. Record fingerprints on an Ethereum test network make edits show up. We tested 300+ records and caught the one that was changed.</p>
+<p><b>Top 5 at the Black Box Hackathon</b>, with Team NirmaanX.</p><p class="soft">React, TypeScript, Node.js, Express, Gemini, Solidity</p>
+<div class="links"><a href="https://nyay-setu-ai.onrender.com/landing.html">Open the live app</a><a href="https://github.com/ShivamShivaay2005/Nyay_Setu_AI">Read the code</a></div></article>
+<article id="analyzer"><a class="shot" href="https://github.com/ShivamShivaay2005/Intelligent-Resume-Analyzer_HiDevs"><img src="resume-analyzer.jpg" width="1290" height="794" alt="Resume Analyzer ranking three sample candidates"></a>
+<h3>Intelligent Resume Analyzer</h3><p>Scores resumes from 0 to 100 with fixed rules, so every point can be explained. An AI assistant finds evidence and answers with sources, but never changes the score.</p>
+<p class="soft">Python, RAG, Chroma, Streamlit, Docker</p>
+<div class="links"><a href="https://youtu.be/SebrAIG4HmQ">Watch the demo</a><a href="https://github.com/ShivamShivaay2005/Intelligent-Resume-Analyzer_HiDevs">Read the code</a></div></article>
+<article id="proofplan"><a class="shot" href="https://proofplan-ai-49qfpchwgda4yrdwetjm6b.streamlit.app/"><img src="proofplan.jpg" width="1000" height="630" loading="lazy" alt="ProofPlan AI board sorting tasks into Do now, Plan next and Batch or delegate"></a>
+<h3>ProofPlan AI</h3><p>Turns messy notes, emails and transcripts into a ranked, time-blocked plan. Every important task shows the line it came from.</p>
+<p class="soft">Python, Streamlit, Gemini, Pandas</p>
+<div class="links"><a href="https://proofplan-ai-49qfpchwgda4yrdwetjm6b.streamlit.app/">Open the live app</a><a href="https://github.com/ShivamShivaay2005/proofplan-ai">Read the code</a></div></article>
+<article id="docvcs"><div class="shot"><div class="diff" role="img" aria-label="Illustration of two versions of a document with removed and added lines"><b>Version 3 compared with version 2</b><div>Project report</div><div class="del">Submit the draft on Monday</div><div class="add">Submit the draft on Friday</div><div>Review with the team</div><div class="add">Add the test results</div></div></div>
+<h3>DocVCS</h3><p>Version control for documents. It saves every version, merges changes, flags conflicts and shows differences in colour, behind secure logins.</p>
+<p class="soft">Python, Flask, SQLite</p></article>
+</div>
+<p class="ml" id="ml"><b>Also built:</b> a student performance predictor that runs as a Django web app, a movie recommender and a fake news detector, with Python, scikit-learn and NLP.</p>
+</section>
+
+<section id="seal" hidden><div class="seal"><div><h2>Try to cheat this claim</h2><p>This is the idea behind Nyay Setu AI. Every record gets a fingerprint, so if someone edits it later, the fingerprint stops matching.</p>
+<label>Crop<input data-f value="Wheat"></label><label>Area lost, in acres<input data-f value="2" inputmode="decimal"></label><label>Claim amount, in rupees<input data-f value="40000" inputmode="numeric"></label></div>
+<div><div class="prints"><div><b>Saved fingerprint</b><div class="print" id="p0" role="img" aria-label="Fingerprint of the original record"></div></div><div><b>Fingerprint now</b><div class="print" id="p1" role="img" aria-label="Fingerprint of the record as edited"></div></div></div>
+<p class="verdict" aria-live="polite"></p><button class="copy" id="undo" type="button">Restore the record</button><p class="soft" style="margin-top:18px">A small demo with a made-up record. It runs only in your browser, using <span style="white-space:nowrap">SHA-256</span>.</p></div></div></section>
+
+<section id="proof"><div class="test"><div><h2>I test the AI, not just ship it</h2><p>I gave the Resume Analyzer 16 questions and counted how often the right passage came up in the top 3 results. One square is one question.</p></div>
+<div><div class="row"><b>Search by meaning found 13 of 16 (81%)</b><div data-n="13" role="img" aria-label="13 of 16 squares filled"></div></div>
+<div class="row w"><b>Plain word matching found 3 of 16 (19%)</b><div data-n="3" role="img" aria-label="3 of 16 squares filled"></div></div></div></div>
+<a class="film" href="https://youtu.be/SebrAIG4HmQ"><img src="resume-analyzer.jpg" width="1290" height="794" loading="lazy" alt=""><span><svg viewBox="0 0 80 80" aria-hidden="true"><circle cx="40" cy="40" r="40" fill="#fff"/><path d="M32 24v32l26-16z" fill="#7a1118"/></svg>Watch the Resume Analyzer in 2 minutes</span></a></section>
+
+<section id="skills"><h2>Skills</h2><dl>
+<div><dt>AI</dt><dd>RAG, embeddings, Chroma, LLM APIs (Gemini, Groq), retrieval evaluation, NLP</dd></div>
+<div><dt>Languages</dt><dd>Python, TypeScript, JavaScript, C++, SQL, basic Java</dd></div>
+<div><dt>Frontend</dt><dd>React, Tailwind CSS, HTML5, CSS3, Bootstrap</dd></div>
+<div><dt>Backend</dt><dd>Node.js, Express, Flask, Django, REST APIs</dd></div>
+<div><dt>Data</dt><dd>Pandas, NumPy, scikit-learn, MySQL, SQLite</dd></div>
+<div><dt>Tools</dt><dd>Git, GitHub, Docker, VS Code, Jupyter, Google Colab</dd></div>
+</dl></section>
+
+<section id="background"><h2>Background</h2><dl>
+<div><dt>Education</dt><dd>B.Tech in Information Technology, MITS Gwalior <span>2024 to 2028 (expected)</span></dd></div>
+<div><dt>Internship</dt><dd>GenAI Developer Intern, Just GenAI, Inc. (HiDevs) <span>10 days, remote</span></dd></div>
+<div><dt>Certifications</dt><dd>Introduction to Large Language Models, NPTEL, Elite + Silver, 76/100 <span>2026</span><br>Front End Web Developer, Infosys Springboard <span>2026</span><br>Azure AI Fundamentals learning path, Microsoft Learn<br>Solutions Architecture Job Simulation, AWS on Forage <span>2024</span><br>Basics of Python, Infosys Springboard <span>2025</span><br>HTML and CSS Bootcamp, LetsUpgrade <span>2024</span></dd></div>
+<div><dt>Award</dt><dd>Special UI/UX Idea, The Black Box Protocol, TECHhelp4U <span>2026</span></dd></div>
+<div><dt>Community</dt><dd>Communications and Social Media Head, GirlScript X Gwalior<br>Management team, Nature Club, MITS Gwalior<br>Teaching volunteer, Robin Hood Academy</dd></div>
+<div><dt>Speaks</dt><dd>English and Hindi</dd></div>
+</dl></section>
+</main>
+<footer id="contact"><div class="wrap"><h2>Have a role or a problem to solve?</h2><p>Email me and I'll reply.</p>
+<div class="btns"><a class="btn p mail" href="mailto:sshivamkumarr2005@gmail.com">sshivamkumarr2005@gmail.com</a><a class="btn" href="https://www.linkedin.com/in/shivam-kumar-a818053b9/">LinkedIn</a><a class="btn" href="https://github.com/ShivamShivaay2005">GitHub</a><a class="btn" href="Shivam_Kumar_Resume.pdf" download>Resume</a></div></div></footer>
+<script>
+// To add a fact: add [text, roles it proves, section it links to] here and a short label at the same place in LABELS.
+const ROLES={ai:"AI and ML",fe:"Frontend",be:"Backend",fs:"Full stack",data:"Data",cloud:"Cloud and DevOps",qa:"Testing",web3:"Blockchain",ux:"UI/UX"};
+const FACTS=[
+["Built a RAG assistant that found the right passage in the top 3 for 81% of test questions","ai data qa","analyzer"],
+["Built a crop-claim platform with React, TypeScript, Node.js and Express","fs fe be","nyay"],
+["Reached the Top 5 at the Black Box Hackathon with Team NirmaanX","fs web3","nyay"],
+["Wrote a 16-question test set to compare AI search with plain word matching","qa ai data","analyzer"],
+["Put record fingerprints on an Ethereum test network with a Solidity contract","web3 be","nyay"],
+["Tested 300+ claim records and caught the one that was changed","qa web3","nyay"],
+["Shipped ProofPlan AI, a live Python and Streamlit app that uses Gemini","ai fs cloud","proofplan"],
+["Packaged the resume analyzer with Docker","cloud be","analyzer"],
+["Built DocVCS, document version control with secure logins in Flask and SQLite","be fs","docvcs"],
+["Used Gemini to check crop-damage photos against claims","ai","nyay"],
+["Built the claims interface with Tailwind CSS and Leaflet maps","fe ux","nyay"],
+["Connected the OpenWeather API to check weather on the claim date","be data","nyay"],
+["Built a student performance predictor with scikit-learn, served by Django","data ai be","ml"],
+["Built a movie recommender in Python","data ai","ml"],
+["Built a fake news detector with NLP","ai data","ml"],
+["Won a Special UI/UX Idea award at The Black Box Protocol, 2026","ux fe","background"],
+["Scored 76/100 in NPTEL's Large Language Models course, Elite + Silver","ai","background"],
+["Completed the Front End Web Developer course from Infosys Springboard","fe ux","background"],
+["Completed the AWS Solutions Architecture job simulation on Forage","cloud","background"],
+["Completed the Azure AI Fundamentals learning path","cloud ai","background"],
+["Completed a 10-day GenAI developer internship at HiDevs","ai","background"],
+["Codes in Python, TypeScript, JavaScript and C++, with SQL on MySQL and SQLite","data be fs","skills"],
+["Uses Git and GitHub, with automatic checks on the resume analyzer","cloud qa","skills"],
+["Leads communications and social media for GirlScript X Gwalior","","background"]];
+const LABELS=["RAG search", "Full-stack app", "Top 5 finish", "Test sets", "Smart contract", "300+ records", "ProofPlan AI", "Docker", "DocVCS", "Photo checks", "Tailwind CSS", "Weather API", "scikit-learn", "Movie picks", "NLP", "UI/UX award", "NPTEL Silver", "Front-end course", "AWS simulation", "Azure path", "AI internship", "SQL and C++", "Git and CI", "Community lead"];
+const $=s=>document.querySelector(s),tiles=$(".tiles"),proof=$(".proof"),roles=$(".roles"),q=$("#q");
+FACTS.forEach((f,i)=>{const b=document.createElement("button");b.className="tile";b.type="button";b.title=f[0];
+b.style.setProperty("--d",(i%8)*25+"ms");b.textContent=LABELS[i];
+b.onclick=()=>show([i],"",i);tiles.append(b)});
+for(const k in ROLES){const b=document.createElement("button");b.type="button";b.textContent=ROLES[k];b.dataset.k=k;b.onclick=()=>role(k);roles.append(b)}
+function press(k){roles.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.k===k))}
+function show(ids,sum,pick){
+ if(pick===undefined)[...tiles.children].forEach((t,i)=>t.classList.toggle("on",ids.includes(i)));
+ [...tiles.children].forEach((t,i)=>t.classList.toggle("pick",i===pick));
+ proof.textContent="";
+ if(sum){const p=document.createElement("p");p.className="sum";p.textContent=sum;proof.append(p)}
+ const ul=document.createElement("ul");
+ ids.slice(0,3).forEach(i=>{const li=document.createElement("li"),a=document.createElement("a");a.href="#"+FACTS[i][2];a.textContent=FACTS[i][0];li.append(a);ul.append(li)});
+ proof.append(ul)}
+let role=function(k){press(k);q.value="";
+ const ids=FACTS.map((f,i)=>i).filter(i=>FACTS[i][1].split(" ").includes(k)).sort((a,b)=>FACTS[a][1].split(" ").indexOf(k)-FACTS[b][1].split(" ").indexOf(k)||a-b);
+ show(ids,ids.length+" facts for "+ROLES[k]+(ids.length>3?", strongest first":""))};
+$("form").onsubmit=e=>{e.preventDefault();const t=q.value.trim();if(!t)return q.focus();press("");
+ const words=t.toLowerCase().split(/[^a-z0-9+#.]+/).filter(w=>w.length>1&&!["and","the","for","with"].includes(w));
+ const hits=FACTS.map((f,i)=>{const s=(f[0]+" "+f[1].split(" ").map(k=>ROLES[k]||"").join(" ")).toLowerCase().split(/[^a-z0-9+#.]+/);return[i,words.filter(w=>s.some(x=>x===w||w.length>3&&x.startsWith(w))).length]}).filter(h=>h[1]).sort((a,b)=>b[1]-a[1]).map(h=>h[0]);
+ show(hits,hits.length?hits.length+(hits.length===1?" fact":" facts")+" for “"+t+"”":"No tile mentions “"+t+"”. Try a broader word, or email me and ask.")};
+document.querySelectorAll("[data-n]").forEach(d=>{for(let i=0;i<16;i++){const s=document.createElement("i");if(i<+d.dataset.n)s.className="y";d.append(s)}});
+// Role links: add ?role=frontend (or any name below) to your site address when you send it to someone.
+const SLUG={ai:"ai",fe:"frontend",be:"backend",fs:"fullstack",data:"data",cloud:"cloud",qa:"testing",web3:"blockchain",ux:"uiux"};
+let current="ai";const copy=$(".ans .copy"),mail=$("a.mail");
+const pickRole=role;role=k=>{pickRole(k);current=k;copy.hidden=false;copy.textContent="Copy a link for "+ROLES[k];mail.href="mailto:sshivamkumarr2005@gmail.com?subject="+encodeURIComponent(ROLES[k]+" role for Shivam")};
+const asked=new URLSearchParams(location.search).get("role"),found=Object.keys(SLUG).find(k=>SLUG[k]===(asked||"").toLowerCase());
+role(found||"ai");if(!found)mail.href="mailto:sshivamkumarr2005@gmail.com";
+if(found){const n=FACTS.filter(f=>f[1].split(" ").includes(found)).length,f=$(".for");f.hidden=false;f.textContent="Hiring for "+ROLES[found]+"? I have "+n+" facts ready for you.";$(".say .btn.p").textContent="See my proof for "+ROLES[found]}
+q.addEventListener("input",()=>{copy.hidden=!!q.value.trim()});
+copy.onclick=async()=>{const url=location.href.split(/[?#]/)[0]+"?role="+SLUG[current];
+ try{await navigator.clipboard.writeText(url);copy.textContent="Link copied"}catch(e){copy.textContent="Add ?role="+SLUG[current]+" to this page's address"}};
+
+// Hero grid: cells light up in a wave on load, then follow the pointer.
+const hero=$(".hero"),cv=$(".glow"),cx=cv.getContext("2d"),C=84,heat=new Map();let raf=0,last=0;
+const calm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+function size(){const d=Math.min(devicePixelRatio||1,2);cv.width=hero.clientWidth*d;cv.height=hero.clientHeight*d;cx.setTransform(d,0,0,d,0,0)}
+function warm(x,y,v,wait){heat.set(x+","+y,{x,y,v,wait:wait||0});if(!raf){last=performance.now();raf=requestAnimationFrame(draw)}}
+function draw(t){const dt=Math.min(50,t-last);last=t;cx.clearRect(0,0,hero.clientWidth,hero.clientHeight);
+ heat.forEach((c,k)=>{if(c.wait>0){c.wait-=dt;return}c.v-=dt/1100;if(c.v<=0)return heat.delete(k);
+  cx.fillStyle="rgba(255,122,108,"+(c.v*.5).toFixed(3)+")";cx.beginPath();cx.roundRect(c.x*C+2,c.y*C+2,C-4,C-4,8);cx.fill()});
+ raf=heat.size?requestAnimationFrame(draw):0}
+size();addEventListener("resize",size);
+if(!calm&&cx.roundRect){const w=hero.clientWidth,h=hero.clientHeight,ox=w*(w>900?.74:.5)/C,oy=h*(w>900?.45:.72)/C;
+ for(let x=0;x<w/C;x++)for(let y=0;y<h/C;y++){const d=Math.hypot(x+.5-ox,y+.5-oy);if(d<9&&x*C>w*(w>900?.36:-1))warm(x,y,Math.max(.25,1-d/9),d*110)}}
+hero.addEventListener("pointermove",e=>{const b=hero.getBoundingClientRect(),x=e.clientX-b.left,y=e.clientY-b.top;hero.style.setProperty("--x",x+"px");hero.style.setProperty("--y",y+"px");if(!calm&&cx.roundRect)warm(Math.floor(x/C),Math.floor(y/C),1)});
+
+// Tamper demo
+if(window.crypto&&crypto.subtle){(async()=>{
+ const f=[...document.querySelectorAll("[data-f]")],start=f.map(i=>i.value),v=$(".verdict");
+ const hash=async a=>[...new Uint8Array(await crypto.subtle.digest("SHA-256",new TextEncoder().encode(JSON.stringify(a))))];
+ const saved=await hash(start);let run=0;
+ const paint=(el,h,cmp)=>{if(!el.children.length)for(let i=0;i<32;i++)el.append(document.createElement("i"));[...el.children].forEach((c,i)=>{c.style.setProperty("--v",(.06+h[i]/255*.9).toFixed(2));c.classList.toggle("bad",!!cmp&&h[i]!==cmp[i])})};
+ const check=async()=>{const me=++run,h=await hash(f.map(i=>i.value));if(me!==run)return;paint($("#p1"),h,saved);const n=h.filter((b,i)=>b!==saved[i]).length;
+  v.classList.toggle("bad",n>0);v.textContent=n?"Caught. "+n+" of 32 blocks no longer match.":"It matches. Now change any value.";$("#undo").hidden=!n};
+ paint($("#p0"),saved);await check();f.forEach(i=>i.addEventListener("input",check));
+ $("#undo").onclick=()=>{f.forEach((i,k)=>i.value=start[k]);check();f[0].focus()};$("#seal").hidden=false})()}
+</script>
+</body>
+</html>
